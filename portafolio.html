@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#323642">
+  <title>Portafolio · Domsuke</title>
+  <meta name="description" content="Portafolio de Domsuke: vista previa y acceso al PDF completo en Google Drive.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mat">
+    <div class="page">
+
+      <header id="inicio">
+        <a class="handle" href="https://instagram.com/domsuke01" target="_blank" rel="noopener">@domsuke01</a>
+
+        <a class="logo" href="index.html" aria-label="Domsuke, ilustradora. Ir al inicio">
+          <img class="logo-mark" src="images/logo.png" alt="" width="640" height="640">
+          <span class="logo-text">
+            <span class="wordmark">Domsuke</span>
+            <span class="tagline">Ilustradora</span>
+          </span>
+        </a>
+
+        <nav aria-label="Secciones" id="mainNav">
+          <a href="index.html" class="nav-link">Inicio</a>
+          <a href="galeria.html" class="nav-link">Trabajos</a>
+          <a href="biografia.html" class="nav-link">Bio</a>
+          <a href="portafolio.html" class="nav-link active" aria-current="page">Portafolio</a>
+          <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+      </header>
+
+            <main>
+
+        <section class="portfolio">
+          <h1>Portafolio</h1>
+          <p>Échale un vistazo aquí mismo o ábrelo completo en Google Drive.</p>
+
+          <div class="pdf-frame">
+            <iframe src="https://drive.google.com/file/d/10slVlPtQCFuiXadsUz1pbW_83T5MI7BF/preview" title="Vista previa del portafolio de Domsuke" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+          </div>
+
+          <div class="portfolio-actions">
+            <a class="btn" href="https://drive.google.com/file/d/10slVlPtQCFuiXadsUz1pbW_83T5MI7BF/view?usp=drive_link" target="_blank" rel="noopener">Abrir en Drive ↗</a>
+            <a class="btn-outline" href="contacto.html">Contacto</a>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+        <span>Fauve Dominique · Domsuke, ilustradora</span>
+        <span>@Domsuke01 · @domsuke01 · domsuke01@gmail.com</span>
+      </footer>
+
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
